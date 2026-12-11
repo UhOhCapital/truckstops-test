@@ -1,0 +1,19 @@
+{
+  "name": "Western Truck Stop Finder",
+  "short_name": "TruckStops",
+  "description": "Find truck stops, rest areas, and tanker jobs across the Western US",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0056b3",
+  "theme_color": "#0056b3",
+  "orientation": "portrait",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
